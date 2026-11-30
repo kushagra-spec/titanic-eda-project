@@ -6,7 +6,9 @@ Exploratory data analysis on the Titanic dataset (`sns.load_dataset("titanic")`,
 
 - [titanic_eda.ipynb](titanic_eda.ipynb) — executed notebook with questions, cleaning rationale, grouped comparisons, and chart.
 - [titanic_eda.html](titanic_eda.html) — exported HTML report (opens directly in a browser).
+- [Live demo](https://raw.githack.com/kushagra-spec/titanic-eda-project/main/titanic_eda.html) — rendered HTML preview, no download needed.
 - [summary.md](summary.md) — short written summary of the three findings.
+- [suggestion_note.md](suggestion_note.md) — ready-to-paste submission text and improvement suggestions.
 
 ## Three findings
 
